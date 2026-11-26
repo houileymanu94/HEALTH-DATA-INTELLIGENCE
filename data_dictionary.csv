@@ -1,0 +1,17 @@
+variable;type;definition;unite;valeurs_autorisees;origine;fichiers
+id_ligne;Entier;Identifiant technique de saisie (ordre d'enregistrement), utilisé pour tracer les anomalies et les corrections;—;1 à 10 982 (brut) ;;
+date;Date ISO 8601 (AAAA-MM-JJ);Date de début de la plage horaire ;;;;
+service;Catégorie;Service du CHH;—;Médecine générale ;;
+plage_horaire;Catégorie;Plage horaire de l'observation;—;Matin (06h-12h) ;;
+consultations;Entier ≥ 0;Nombre de patients pris en charge (consultation, soin ou admission) pendant la plage, tous motifs confondus ;;;;
+personnel_present;Entier ≥ 0;Nombre de professionnels soignants (médecins, infirmiers, sages-femmes) affectés au service et présents pendant la plage;Agents;≥ 1 si service ouvert ;;
+capacite_theorique;Entier ≥ 0;Nombre maximal d'actes réalisables pendant la plage = personnel présent × productivité par agent (service × plage);Actes;> 0 si service ouvert ;;
+service_ouvert;Booléen;Indique si le service était opérationnel pendant la plage;—;True ;;
+jour_semaine;Catégorie ordonnée;Jour de la semaine de la date, en français;—;lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche (ordre lundi → dimanche);Dérivée de date : data_cleaning.ipynb;propre
+mois;Entier;Mois civil de la date;—;1 à 12;Dérivée de date;propre
+mois_libelle;Catégorie;Libellé français du mois;—;janvier … décembre;Dérivée de date;propre
+annee;Entier;Année civile de la date (variable « année » du référentiel);—;2023;;
+trimestre;Catégorie;Trimestre civil de la date;—;T1 ;;
+est_weekend;Booléen;Vrai si la date tombe un samedi ou un dimanche;—;True ;;
+taux_utilisation_capacite;Décimal;consultations ÷ capacite_theorique × 100 ;;;;
+statut_qualite;Catégorie;Traçabilité du nettoyage pour la ligne;—;origine ;;

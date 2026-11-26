@@ -1,0 +1,6 @@
+N°,Hypothèse,Critère,Résultat,Test,Conclusion,Introduite dans la simulation ?
+H1,Pédiatrie la plus sollicitée,Pédiatrie ≥ Méd. générale + 10 pts,"-12,0 points (Pédiatrie 64,7 % ; Méd. générale 76,6 %)","Mann-Whitney p < 0,001",INFIRMÉE,non
+H2,Hausse en saison des pluies,+10 % de consultations par jour,"Hôpital +7,0 % ; Pédiatrie +13,9 %",Mann-Whitney,PARTIELLE (Pédiatrie seule),oui
+H3,Matin et semaine,Matin > 50 % ; Soirée Urg. > 25 % ; week-end −20 %,"Matin 62 / 55 / 49,5 % ; Soirée Urg. 43 % ; week-end −31 à −51 %",Mann-Whitney,LARGEMENT VÉRIFIÉE,oui
+H4,Saturations masquées,> 5 % de plages ≥ 95 %,15 à 24 % selon le service ; 21 % en saison des pluies contre 15 %,IC 95 % ; khi-deux,VÉRIFIÉE,indirectement
+H5,Personnel non ajusté,"Charge pointe / médiane ≥ 1,5","Rapport 1,29 à 1,47 ; corrélation mensuelle ≈ 0",Spearman,PARTIELLE,oui
